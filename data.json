@@ -20,15 +20,15 @@
       "id": "p1",
       "name": "Yei",
       "pokemon": "snorlax",
-      "balance": 75,
-      "badgesUnlocked": 1
+      "balance": 270,
+      "badgesUnlocked": 4
     },
     {
       "id": "p2",
       "name": "Rosmarinus",
       "pokemon": "abra",
-      "balance": 150,
-      "badgesUnlocked": 2
+      "balance": 225,
+      "badgesUnlocked": 3
     },
     {
       "id": "p3",
